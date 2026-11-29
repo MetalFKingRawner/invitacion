@@ -3,436 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A1324">
 <title>Invitación · Intercambio de regalos Tesorería 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* =====================================================================
-   BASE + BARRA SUPERIOR
-   Para publicar UNA sola propuesta: borra la <nav class="topbar">, las
-   otras <section class="prop"> y deja la elegida con la clase "active".
-   ===================================================================== */
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{margin:0;background:#0A1324;font-family:'DM Sans',system-ui,sans-serif;-webkit-text-size-adjust:100%}
 a{text-decoration:none}
 button{font-family:inherit}
-img,svg{max-width:100%}
 
-.topbar{position:fixed;top:0;left:0;right:0;height:56px;z-index:1000;display:flex;align-items:center;gap:8px;padding:0 12px;background:rgba(10,19,36,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(250,243,228,.15);overflow-x:auto;scrollbar-width:none}
-.topbar::-webkit-scrollbar{display:none}
-.topbar .brand{flex:none;margin-right:6px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#E9C46A;white-space:nowrap}
-.topbar button{flex:none;min-height:40px;padding:0 16px;border:1px solid rgba(250,243,228,.28);border-radius:999px;background:transparent;color:#DCE3F0;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
-.topbar button:hover{background:rgba(250,243,228,.1)}
-.topbar button[aria-pressed="true"]{background:#E9C46A;border-color:#E9C46A;color:#0A1324;font-weight:600}
-
-.prop{display:none;margin-top:56px;position:relative;overflow:hidden}
-.prop.active{display:block}
-.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-.ph{background:#FFE9A8;color:#14233F;padding:2px 8px;border-radius:3px;font-weight:600}
-.logo-slot{width:140px;height:56px;border:1px dashed currentColor;display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
-
-/* ----- keyframes compartidos ----- */
-@keyframes fallA{0%{transform:translate(0,-10px);opacity:0}12%{opacity:.85}100%{transform:translate(28px,760px);opacity:0}}
-@keyframes fallB{0%{transform:translate(0,-10px);opacity:0}12%{opacity:.9}100%{transform:translate(-26px,780px);opacity:0}}
+/* ----- keyframes ----- */
 @keyframes fallD{0%{transform:translate(0,-10px);opacity:0}10%{opacity:.85}100%{transform:translate(28px,1000px);opacity:0}}
-@keyframes confC{0%{transform:translate(0,-14px) rotate(0);opacity:0}10%{opacity:.9}100%{transform:translate(34px,820px) rotate(540deg);opacity:0}}
 @keyframes tw{0%,100%{opacity:.4}50%{opacity:1}}
-@keyframes swingB{0%{transform:rotate(-5deg)}100%{transform:rotate(5deg)}}
-@keyframes swingC{0%{transform:rotate(-3deg)}100%{transform:rotate(3deg)}}
-@keyframes bobC{0%{transform:translateY(0)}100%{transform:translateY(-6px)}}
 @keyframes wiggleD{0%,55%,100%{transform:rotate(0)}65%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}85%{transform:rotate(-2deg)}}
 @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-
+.pulse{animation:pulse 1.8s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){
-  .flake,.bulb,.bauble,.tag,.bow,.wig,.pulse{animation:none!important}
+  .flake,.bulb,.pulse,.d-wig{animation:none!important}
   .flake{opacity:.5!important}
 }
 
-/* =====================================================================
-   OPCIÓN A · AZUL Y DORADO
-   ===================================================================== */
-.pA{background:#0E1A2F;color:#F6EFE0;min-height:calc(100vh - 56px)}
-.pA .hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;padding:72px 24px 64px;min-height:640px;background:#0A1324}
-.pA .hero>:not(.snow){position:relative}
-.pA .eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#D9B26F}
-.pA h1{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(44px,8vw,88px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance;max-width:900px}
-.pA h1 em{color:#D9B26F}
-.pA .tagline{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,28px)}
-.pA .lead{margin:0;max-width:520px;font-size:17px;line-height:1.6;color:#C5CEDF;text-wrap:pretty}
-.pA .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:8px}
-.pA .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font-size:16px;border-radius:999px}
-.pA .btn-gold{background:#D9B26F;color:#0A1324;font-weight:600}
-.pA .btn-gold:hover{background:#E8C98F}
-.pA .btn-line{border:1px solid rgba(246,239,224,.55);color:#F6EFE0;font-weight:500}
-.pA .btn-line:hover{background:rgba(246,239,224,.1)}
-.pA .voucher-wrap{display:flex;justify-content:center;padding:8px 24px 72px}
-.pA .voucher{width:100%;max-width:620px;background:#F6EFE0;color:#14233F;border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.35);overflow:hidden}
-.pA .v-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;padding:28px 32px 22px}
-.pA .v-head p{margin:0;font-size:12px}
-.pA .v-head .t{font-weight:600;letter-spacing:.22em;text-transform:uppercase}
-.pA .v-head .f{letter-spacing:.12em;color:#4A5670}
-.pA .perf{position:relative;border-top:2px dashed rgba(20,35,63,.2);margin:0 20px}
-.pA .perf i{position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:#0E1A2F}
-.pA .perf i:first-child{left:-32px}
-.pA .perf i:last-child{right:-32px}
-.pA .v-rows{padding:8px 32px 12px}
-.pA .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding:16px 0;border-bottom:1px solid rgba(20,35,63,.12)}
-.pA .row:last-child{border-bottom:0}
-.pA .row .k{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#4A5670}
-.pA .row .v{font-family:'Fraunces',Georgia,serif;font-size:20px}
-.pA .row .v.ph{font-family:'DM Sans',sans-serif;font-size:15px}
-.pA .row a.v{color:#8A5A00;text-decoration:underline;text-underline-offset:4px}
-.pA .row a.v:hover{color:#5C3B00}
-.pA .v-foot{padding:18px 32px 26px;border-top:2px dashed rgba(20,35,63,.2);text-align:center}
-.pA .v-foot p{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:16px;color:#4A5670}
-.pA .honor{display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 24px 80px;text-align:center}
-.pA .honor .kicker{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#D9B26F}
-.pA .honor .sub{margin:0 0 20px;max-width:520px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,26px);line-height:1.35;text-wrap:balance}
-.pA .cards{width:100%;max-width:760px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
-.pA .card{display:flex;flex-direction:column;align-items:center;gap:10px;padding:32px 24px;background:#14233F;border:1px solid rgba(217,178,111,.35);border-radius:6px}
-.pA .card .ab{font-size:13px;font-weight:600;letter-spacing:.3em;color:#D9B26F}
-.pA .card .nm{font-family:'Fraunces',Georgia,serif;font-size:26px;line-height:1.2;text-wrap:balance}
-.pA footer{display:flex;justify-content:center;padding:28px 24px 40px;border-top:1px solid rgba(246,239,224,.15)}
-.pA footer p{margin:0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#AEB9CF;text-align:center}
+/* ----- escena ----- */
+.pD{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;min-height:860px;background:#0A1324;color:#FAF3E4}
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.lights{position:relative;width:100%;height:76px;flex-shrink:0}
+.lights svg{position:absolute;left:0;top:0;width:100%;height:40px}
+.bulbs{position:absolute;left:0;top:0;width:100%;display:flex;justify-content:space-between;padding:0 4px}
+.stage{position:relative;width:calc(100% - 32px);max-width:460px;height:760px;margin-top:16px}
 
-/* =====================================================================
-   OPCIÓN B · VERDE Y ROJO
-   ===================================================================== */
-.pB{background:#0A2E22;color:#FAF3E4;min-height:calc(100vh - 56px)}
-.pB .hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;padding:0 24px 72px;min-height:720px;background:#0C3B2C}
-.pB .hero>:not(.snow){position:relative}
-.pB .lights{width:100%;height:76px;flex-shrink:0}
-.pB .lights svg{position:absolute;left:0;top:0;width:100%;height:40px}
-.pB .bulbs{position:absolute;left:0;top:0;width:100%;display:flex;justify-content:space-between;padding:0 4px}
-.pB .bauble{transform-origin:50% 0;animation:swingB 3.6s ease-in-out infinite alternate}
-.pB .pill{margin:6px 0 0;display:inline-block;padding:8px 20px;background:#B3213A;color:#FAF3E4;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;border-radius:3px}
-.pB h1{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(44px,8vw,84px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance;max-width:880px}
-.pB h1 em{color:#F2C14E}
-.pB .tagline{margin:0;max-width:560px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,26px);line-height:1.35;text-wrap:balance}
-.pB .lead{margin:0;max-width:500px;font-size:17px;line-height:1.6;color:#D3DED6;text-wrap:pretty}
-.pB .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:6px}
-.pB .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font-size:16px;border-radius:999px}
-.pB .btn-red{background:#B3213A;color:#FAF3E4;font-weight:600}
-.pB .btn-red:hover{background:#D1364B}
-.pB .btn-line{border:1px solid rgba(250,243,228,.6);color:#FAF3E4;font-weight:500}
-.pB .btn-line:hover{background:rgba(250,243,228,.1)}
-.pB .details{display:flex;flex-direction:column;align-items:center;gap:20px;padding:72px 24px;background:#FAF3E4;color:#0C3B2C}
-.pB .details .kicker{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#9A1B30}
-.pB .grid3{width:100%;max-width:900px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px}
-.pB .box{display:flex;flex-direction:column;align-items:center;gap:10px;padding:28px 24px;background:#fff;border:1px solid rgba(12,59,44,.15);border-radius:6px;text-align:center}
-.pB .box .k{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#9A1B30}
-.pB .box .v{font-family:'Fraunces',Georgia,serif;font-size:24px;line-height:1.2}
-.pB .box .v.ph{font-family:'DM Sans',sans-serif;font-size:15px}
-.pB .box a.v{color:#9A1B30;text-decoration:underline;text-underline-offset:4px}
-.pB .box a.v:hover{color:#5E0F1C}
-.pB .strip{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:8px;padding:14px 24px;background:#0C3B2C;color:#FAF3E4;border-radius:999px;text-align:center;font-size:15px}
-.pB .strip b{font-weight:600}
-.pB .strip span{color:#D3DED6}
-.pB .honor{display:flex;flex-direction:column;align-items:center;gap:12px;padding:72px 24px 80px;background:#7A1626;text-align:center}
-.pB .honor .kicker{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#F2C14E}
-.pB .honor .sub{margin:0 0 20px;max-width:520px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,26px);line-height:1.35;text-wrap:balance}
-.pB .cards{width:100%;max-width:760px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
-.pB .card{display:flex;flex-direction:column;align-items:center;gap:10px;padding:32px 24px;background:#5E0F1C;border:1px solid rgba(242,193,78,.45);border-radius:6px}
-.pB .card .ab{font-size:13px;font-weight:600;letter-spacing:.3em;color:#F2C14E}
-.pB .card .nm{font-family:'Fraunces',Georgia,serif;font-size:26px;line-height:1.2;text-wrap:balance}
-.pB footer{display:flex;justify-content:center;padding:28px 24px 40px;background:#0A2E22}
-.pB footer p{margin:0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#B9C9BF;text-align:center}
+.d-eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#E9C46A}
+.d-title{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(34px,9vw,50px);line-height:1.05;letter-spacing:-.01em}
+.d-title em{color:#E9C46A}
+.d-sub{margin:0;max-width:380px;font-size:16px;line-height:1.5;color:#C5CEDF;text-wrap:balance}
+.d-wig{position:absolute;inset:0;transform-origin:50% 100%}
+.d-body{position:absolute;top:130px;left:10px;width:240px;height:170px;background:#B3213A;border-radius:4px;box-shadow:inset 10px 0 0 #C42A44,inset -10px 0 0 #9A1B30}
+.d-lid-rib{position:absolute;top:0;left:108px;width:44px;height:44px;background:#E9C46A}
 
-/* =====================================================================
-   OPCIÓN C · PAPEL DE REGALO
-   ===================================================================== */
-.pC{background:#EFE4CD;color:#14442F;min-height:calc(100vh - 56px)}
-.pC .hero{position:relative;display:flex;flex-direction:column;align-items:center;padding:36px 24px 72px;min-height:780px}
-.pC .hero>:not(.snow):not(.ribbon){position:relative}
-.pC .ribbon{position:absolute;left:50%;top:0;bottom:0;width:64px;margin-left:-32px;background:#B3213A;box-shadow:inset 8px 0 0 #C42A44,inset -8px 0 0 #9A1B30}
-.pC .bow{animation:bobC 2.6s ease-in-out infinite alternate}
-.pC .string{width:2px;height:36px;background:#8A6414}
-.pC .tag{width:100%;max-width:460px;transform-origin:50% 0;animation:swingC 4.2s ease-in-out infinite alternate;filter:drop-shadow(0 18px 24px rgba(20,40,30,.28))}
-.pC .tag-in{position:relative;clip-path:polygon(14% 0,86% 0,100% 8%,100% 100%,0 100%,0 8%);background:#FFFBF0;padding:64px 32px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
-.pC .hole{position:absolute;top:18px;left:50%;margin-left:-11px;width:22px;height:22px;border-radius:50%;background:#EFE4CD;border:2px solid #C9962F}
-.pC .for{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#9A1B30}
-.pC h1{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(38px,9vw,58px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
-.pC h1 em{color:#9A1B30}
-.pC .yr{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:22px}
-.pC .rule{width:64px;height:2px;background:#C9962F}
-.pC .warn{margin:0;max-width:340px;font-size:16px;line-height:1.55;color:#3F5448;text-wrap:balance}
-.pC .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:36px}
-.pC .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font-size:16px;border-radius:999px}
-.pC .btn-red{background:#B3213A;color:#FFFBF0;font-weight:600}
-.pC .btn-red:hover{background:#C42A44}
-.pC .btn-line{border:1.5px solid #14442F;background:#EFE4CD;color:#14442F;font-weight:500}
-.pC .btn-line:hover{background:rgba(20,68,47,.08)}
-.pC .pack{display:flex;justify-content:center;padding:72px 24px;background:#FFFBF0}
-.pC .pack-in{width:100%;max-width:620px;display:flex;flex-direction:column;gap:6px}
-.pC .pack .kicker{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#9A1B30;text-align:center}
-.pC .li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:14px 0}
-.pC .li .k{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-.pC .li .dots{flex:1 1 24px;min-width:24px;border-bottom:2px dotted rgba(20,68,47,.4)}
-.pC .li .v{font-family:'Fraunces',Georgia,serif;font-size:22px;text-align:right}
-.pC .li .v.ph{font-family:'DM Sans',sans-serif;font-size:15px}
-.pC .li a.v{color:#9A1B30;text-decoration:underline;text-underline-offset:4px}
-.pC .li a.v:hover{color:#5E0F1C}
-.pC .pack .bal{margin:18px 0 0;text-align:center;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:18px;color:#3F5448}
-.pC .honor{display:flex;flex-direction:column;align-items:center;gap:12px;padding:72px 24px 88px;background:#14442F;color:#FFFBF0;text-align:center}
-.pC .honor .kicker{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#E9C46A}
-.pC .honor .sub{margin:0 0 24px;max-width:520px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,26px);line-height:1.35;text-wrap:balance}
-.pC .cards{width:100%;max-width:760px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
-.pC .card{display:flex;flex-direction:column;align-items:center;gap:10px;padding:32px 24px;background:#FFFBF0;color:#14442F;border-radius:4px;box-shadow:0 14px 28px rgba(0,0,0,.3)}
-.pC .card:nth-child(1){transform:rotate(-1.5deg)}
-.pC .card:nth-child(2){transform:rotate(1.5deg)}
-.pC .card .ab{font-size:13px;font-weight:600;letter-spacing:.3em;color:#9A1B30}
-.pC .card .nm{font-family:'Fraunces',Georgia,serif;font-size:26px;line-height:1.2;text-wrap:balance}
-.pC footer{display:flex;justify-content:center;padding:28px 24px 40px;background:#0E3524}
-.pC footer p{margin:0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#B9CCBF;text-align:center}
+/* ----- tarjetas ----- */
+.d-card-in{min-height:470px;padding:40px 28px 76px;background:#FFFBF0;color:#14233F;border-radius:8px;box-shadow:0 24px 50px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.d-card-in.noPad{padding:0;display:block;overflow:hidden;text-align:left;min-height:0}
+.d-card-in.noPad .rc-foot{padding-bottom:76px}
+.d-k{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#9A1B30}
+.d-h{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(30px,7vw,40px);line-height:1.1;text-wrap:balance}
+.d-h.big{font-size:clamp(36px,9vw,52px);line-height:1.04;letter-spacing:-.01em}
+.d-h.bold{font-weight:700}
+.d-h em{color:#9A1B30}
+.d-hora{margin:0;font-family:'Fraunces',Georgia,serif;font-size:clamp(34px,8vw,46px);font-weight:600;line-height:1.1}
+.d-it{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:22px;line-height:1.3;text-wrap:balance}
+.d-it.ley{font-size:30px;font-style:normal;font-weight:600;margin:4px 0 8px}
+.d-p{margin:0;max-width:340px;font-size:16px;line-height:1.55;color:#3F4D68;text-wrap:balance}
+.d-rule{width:64px;height:2px;background:#C9962F}
+.d-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:0;border-radius:999px;background:#B3213A;color:#FFFBF0;font-weight:600;font-size:16px;cursor:pointer}
+.d-btn:hover:not(:disabled){background:#C42A44}
+.d-btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border:1.5px solid #14233F;color:#14233F;font-weight:600;font-size:16px;border-radius:999px;background:transparent}
+.d-btn-line:hover{background:rgba(20,35,63,.08)}
+.d-name{width:100%;display:flex;flex-direction:column;gap:6px;padding:18px 16px;border:1px solid #C9962F;border-radius:6px}
+.d-name .ab{font-size:13px;font-weight:600;letter-spacing:.3em;color:#9A1B30}
+.d-name .nm{font-family:'Fraunces',Georgia,serif;font-size:24px;line-height:1.2;text-wrap:balance}
 
-/* =====================================================================
-   OPCIÓN D · REGALO INTERACTIVO
-   ===================================================================== */
-.pD{background:#0A1324;color:#FAF3E4;min-height:860px}
-.pD.active{display:flex;flex-direction:column;align-items:center}
-.pD .lights{position:relative;width:100%;height:76px;flex-shrink:0}
-.pD .lights svg{position:absolute;left:0;top:0;width:100%;height:40px}
-.pD .bulbs{position:absolute;left:0;top:0;width:100%;display:flex;justify-content:space-between;padding:0 4px}
-.pD .stage{position:relative;width:calc(100% - 32px);max-width:460px;height:760px;margin-top:16px}
-.pD .d-eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#E9C46A}
-.pD .d-title{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(36px,9vw,52px);line-height:1.05;letter-spacing:-.01em}
-.pD .d-title em{color:#E9C46A}
-.pD .d-sub{margin:0;max-width:380px;font-size:16px;line-height:1.5;color:#C5CEDF;text-wrap:balance}
-.pD .d-wig{position:absolute;inset:0;transform-origin:50% 100%}
-.pD .d-body{position:absolute;top:130px;left:10px;width:240px;height:170px;background:#B3213A;border-radius:4px;box-shadow:inset 10px 0 0 #C42A44,inset -10px 0 0 #9A1B30}
-.pD .d-lid-rib{position:absolute;top:0;left:108px;width:44px;height:44px;background:#E9C46A}
-.pD .d-card-in{min-height:440px;padding:40px 28px 32px;background:#FFFBF0;color:#14233F;border-radius:8px;box-shadow:0 24px 50px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
-.pD .d-card-in.noPad{padding:0;display:block;overflow:hidden;text-align:left}
-.pD .d-k{margin:0;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#9A1B30}
-.pD .d-h{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(30px,7vw,40px);line-height:1.1;text-wrap:balance}
-.pD .d-h.big{font-size:clamp(36px,9vw,52px);line-height:1.04;letter-spacing:-.01em}
-.pD .d-h em{color:#9A1B30}
-.pD .d-it{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:22px;line-height:1.3;text-wrap:balance}
-.pD .d-p{margin:0;max-width:340px;font-size:16px;line-height:1.55;color:#3F4D68;text-wrap:balance}
-.pD .d-rule{width:64px;height:2px;background:#C9962F}
-.pD .d-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:0;border-radius:999px;background:#B3213A;color:#FFFBF0;font-weight:600;font-size:16px;cursor:pointer}
-.pD .d-btn:hover:not(:disabled){background:#C42A44}
-.pD .d-btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border:1.5px solid #14233F;color:#14233F;font-weight:600;font-size:16px;border-radius:999px;background:transparent}
-.pD .d-btn-line:hover{background:rgba(20,35,63,.08)}
-.pD .d-name{width:100%;display:flex;flex-direction:column;gap:6px;padding:18px 16px;border:1px solid #C9962F;border-radius:6px}
-.pD .d-name .ab{font-size:13px;font-weight:600;letter-spacing:.3em;color:#9A1B30}
-.pD .d-name .nm{font-family:'Fraunces',Georgia,serif;font-size:24px;line-height:1.2;text-wrap:balance}
-.pD .rc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;padding:20px 24px;background:#14442F;color:#FFFBF0}
-.pD .rc-head span{font-size:12px}
-.pD .rc-head .t{font-weight:600;letter-spacing:.2em;text-transform:uppercase}
-.pD .rc-head .f{letter-spacing:.12em;color:#C9DACF}
-.pD .rc-rows{display:flex;flex-direction:column;padding:8px 24px 0}
-.pD .rc-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:12px 0;border-bottom:1px solid rgba(20,35,63,.12)}
-.pD .rc-row:last-child{border-bottom:0}
-.pD .rc-row .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#3F4D68}
-.pD .rc-row .v{font-family:'Fraunces',Georgia,serif;font-size:17px}
-.pD .rc-row .v.ph{font-family:'DM Sans',sans-serif;font-size:14px}
-.pD .rc-foot{display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 24px 24px;text-align:center}
-.pD .rc-foot .it{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:15px;color:#3F4D68}
-.pD .rc-foot .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.pD .rc-foot .acts a{min-height:48px;padding:0 22px;font-size:15px}
-.pD .d-link{min-height:44px;padding:0 12px;border:0;background:none;color:#3F4D68;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.pD .d-ghost{min-height:44px;min-width:64px;padding:0 8px;border:0;background:none;color:#C5CEDF;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.pD .d-ghost:hover:not(:disabled){color:#FAF3E4}
-.pD .d-dots{display:flex;gap:8px;align-items:center}
-.pD .d-dots span{display:block;width:10px;height:10px;border-radius:50%;transition:background .4s}
+/* ----- comprobante ----- */
+.rc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;padding:20px 24px;background:#14442F;color:#FFFBF0}
+.rc-head span{font-size:12px}
+.rc-head .t{font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.rc-head .f{letter-spacing:.12em;color:#C9DACF}
+.rc-rows{display:flex;flex-direction:column;padding:8px 24px 0}
+.rc-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:12px 0;border-bottom:1px solid rgba(20,35,63,.12)}
+.rc-row:last-child{border-bottom:0}
+.rc-row .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#3F4D68}
+.rc-row .v{font-family:'Fraunces',Georgia,serif;font-size:17px}
+.rc-foot{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px 24px 24px;text-align:center}
+.rc-foot .it{margin:0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:17px;line-height:1.35;color:#14233F;text-wrap:balance}
+.rc-foot .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.rc-foot .acts a{min-height:48px;padding:0 22px;font-size:15px}
+.cal-note{margin:0;font-size:13px;line-height:1.5;color:#3F4D68;text-wrap:balance}
+.cal-note[hidden]{display:none}
+.cal-note a{color:#9A1B30;text-decoration:underline;text-underline-offset:3px}
+.d-link{min-height:44px;padding:0 12px;border:0;background:none;color:#3F4D68;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* ----- controles ----- */
+.d-ghost{min-height:44px;min-width:64px;padding:0 8px;border:0;background:none;color:#C5CEDF;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.d-ghost:hover:not(:disabled){color:#FAF3E4}
+.d-dots{display:flex;gap:8px;align-items:center}
+.d-dots span{display:block;width:10px;height:10px;border-radius:50%;transition:background .4s}
+
+/* ----- música ----- */
+.music-btn{position:fixed;top:12px;right:12px;z-index:100;width:44px;height:44px;border-radius:50%;border:1px solid rgba(250,243,228,.4);background:rgba(10,19,36,.7);color:#FAF3E4;display:none;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(6px)}
+.music-btn.show{display:flex}
+.music-btn:hover{background:rgba(250,243,228,.15)}
+.music-btn .off{display:none}
+.music-btn[aria-pressed="false"] .on{display:none}
+.music-btn[aria-pressed="false"] .off{display:block}
+
+/* ----- Santa dentro de las tarjetas (esquina inferior derecha) -----
+   El tamaño se cambia aquí; la posición la calcula el script.          */
+#d-santa{display:none;position:absolute;z-index:30;width:100px;height:auto;pointer-events:none;user-select:none}
+@media (min-width:520px){#d-santa{width:120px}}
 </style>
 </head>
 <body>
 
-<nav class="topbar" aria-label="Cambiar propuesta">
-  <span class="brand">Propuestas</span>
-  <button type="button" data-tab="a" aria-pressed="true">A · Azul y dorado</button>
-  <button type="button" data-tab="b" aria-pressed="false">B · Verde y rojo</button>
-  <button type="button" data-tab="c" aria-pressed="false">C · Papel de regalo</button>
-  <button type="button" data-tab="d" aria-pressed="false">D · Regalo interactivo</button>
-</nav>
+<!-- Botón de música (se muestra solo si CONFIG.audioSrc tiene archivo) -->
+<button type="button" class="music-btn" id="music-btn" aria-pressed="true" aria-label="Música: silenciar o activar">
+  <svg class="on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path><path d="M18.5 5.5a9 9 0 0 1 0 13"></path></svg>
+  <svg class="off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"></path><path d="m16 9 6 6"></path><path d="m22 9-6 6"></path></svg>
+</button>
 
-<!-- ===================================================================
-     OPCIÓN A · AZUL Y DORADO
-     =================================================================== -->
-<section class="prop pA active" id="prop-a">
-  <header class="hero">
-    <div class="snow" data-snow="A"></div>
-    <!-- LOGO (opcional): descomenta y pon tu archivo
-    <img class="logo" src="logo.png" alt="Logo" style="max-height:56px">
-    -->
-    <p class="eyebrow">Tesorería 2026 · Cierre de año</p>
-    <svg aria-hidden="true" width="96" height="96" viewBox="0 0 120 120" fill="none" stroke="#D9B26F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="22" y="44" width="76" height="18" rx="2"></rect>
-      <rect x="28" y="62" width="64" height="44" rx="2"></rect>
-      <path d="M60 44V106"></path>
-      <path d="M60 44C42 14 16 28 40 44"></path>
-      <path d="M60 44C78 14 104 28 80 44"></path>
-    </svg>
-    <h1>Intercambio de <em>regalos</em></h1>
-    <p class="tagline">Un cierre de año con balance positivo.</p>
-    <p class="lead">Estás cordialmente invitado a cerrar el ejercicio 2026 como se debe: entre compañeros y con regalos de por medio.</p>
-    <div class="cta">
-      <a class="btn btn-gold js-maps" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver ubicación</a>
-      <a class="btn btn-line js-cal" href="#" target="_blank" rel="noopener">Agregar al calendario</a>
-    </div>
-  </header>
-
-  <section class="voucher-wrap">
-    <div class="voucher">
-      <div class="v-head">
-        <p class="t">Comprobante de invitación</p>
-        <p class="f">Folio TES-2026</p>
-      </div>
-      <div class="perf"><i></i><i></i></div>
-      <div class="v-rows">
-        <div class="row"><span class="k">Concepto</span><span class="v">Intercambio de regalos · Tesorería 2026</span></div>
-        <div class="row"><span class="k">Fecha</span><span class="v">Miércoles 9 de diciembre de 2026</span></div>
-        <div class="row"><span class="k">Hora</span><span class="v ph js-hora">[HORA POR CONFIRMAR]</span></div>
-        <div class="row"><span class="k">Lugar</span><a class="v js-maps js-lugar" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-        <div class="row"><span class="k">Forma de pago</span><span class="v">Buena vibra</span></div>
-      </div>
-      <div class="v-foot"><p>Este comprobante no requiere factura.</p></div>
-    </div>
-  </section>
-
-  <section class="honor">
-    <p class="kicker">Invitados de honor</p>
-    <p class="sub">Con su presencia, este cierre de año queda oficialmente autorizado.</p>
-    <div class="cards">
-      <div class="card"><span class="ab">CP</span><span class="nm">Silvia Estela Reyes Gonzalez</span></div>
-      <div class="card"><span class="ab">LD</span><span class="nm">Karla Itzayareth Ramírez Onofre</span></div>
-    </div>
-  </section>
-
-  <footer><p>Tesorería · Intercambio de regalos 2026</p></footer>
-</section>
-
-<!-- ===================================================================
-     OPCIÓN B · VERDE Y ROJO
-     =================================================================== -->
-<section class="prop pB" id="prop-b">
-  <header class="hero">
-    <div class="snow" data-snow="B"></div>
-    <div class="lights" aria-hidden="true">
-      <svg viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 2 Q50 38 100 2" fill="none" stroke="#06241A" stroke-width="2" vector-effect="non-scaling-stroke"></path></svg>
-      <div class="bulbs" data-bulbs="B"></div>
-    </div>
-    <!-- LOGO (opcional): descomenta y pon tu archivo
-    <img class="logo" src="logo.png" alt="Logo" style="max-height:56px">
-    -->
-    <svg class="bauble" aria-hidden="true" width="104" height="150" viewBox="0 0 104 150">
-      <path d="M52 0V34" stroke="#F2C14E" stroke-width="2" fill="none"></path>
-      <rect x="42" y="30" width="20" height="14" rx="3" fill="#F2C14E"></rect>
-      <circle cx="52" cy="98" r="52" fill="#B3213A"></circle>
-      <path d="M4 90C30 106 74 106 100 90" stroke="#F2C14E" stroke-width="3" fill="none"></path>
-      <path d="M8 108C34 122 70 122 96 108" stroke="#F2C14E" stroke-width="1.5" fill="none" opacity=".8"></path>
-      <path d="M26 74C30 62 40 54 52 52" stroke="#FAF3E4" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"></path>
-    </svg>
-    <p class="pill">Tesorería 2026</p>
-    <h1>Intercambio de <em>regalos</em></h1>
-    <p class="tagline">Aquí lo único que se concilia es la buena compañía.</p>
-    <p class="lead">Estás cordialmente invitado a cerrar el año con el equipo de Tesorería.</p>
-    <div class="cta">
-      <a class="btn btn-red js-maps" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver ubicación</a>
-      <a class="btn btn-line js-cal" href="#" target="_blank" rel="noopener">Agregar al calendario</a>
-    </div>
-  </header>
-
-  <section class="details">
-    <p class="kicker">Los detalles</p>
-    <div class="grid3">
-      <div class="box"><span class="k">Fecha</span><span class="v">Miércoles 9 de diciembre de 2026</span></div>
-      <div class="box"><span class="k">Hora</span><span class="v ph js-hora">[HORA POR CONFIRMAR]</span></div>
-      <div class="box"><span class="k">Lugar</span><a class="v js-maps js-lugar" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-    </div>
-    <div class="strip"><b>Forma de pago: buena vibra</b><span>Este evento no requiere factura</span></div>
-  </section>
-
-  <section class="honor">
-    <p class="kicker">Invitados de honor</p>
-    <p class="sub">Con su presencia, este cierre de año queda oficialmente autorizado.</p>
-    <div class="cards">
-      <div class="card"><span class="ab">CP</span><span class="nm">Silvia Estela Reyes Gonzalez</span></div>
-      <div class="card"><span class="ab">LD</span><span class="nm">Karla Itzayareth Ramírez Onofre</span></div>
-    </div>
-  </section>
-
-  <footer><p>Tesorería · Intercambio de regalos 2026</p></footer>
-</section>
-
-<!-- ===================================================================
-     OPCIÓN C · PAPEL DE REGALO
-     =================================================================== -->
-<section class="prop pC" id="prop-c">
-  <header class="hero">
-    <div class="ribbon"></div>
-    <div class="snow" data-snow="C"></div>
-    <!-- LOGO (opcional): descomenta y pon tu archivo
-    <img class="logo" src="logo.png" alt="Logo" style="max-height:48px;margin-bottom:12px">
-    -->
-    <svg class="bow" aria-hidden="true" width="220" height="120" viewBox="0 0 220 120">
-      <path d="M110 70C80 8 12 6 22 52C30 86 84 82 110 70Z" fill="#B3213A" stroke="#7A1626" stroke-width="2"></path>
-      <path d="M110 70C140 8 208 6 198 52C190 86 136 82 110 70Z" fill="#B3213A" stroke="#7A1626" stroke-width="2"></path>
-      <path d="M104 78L74 116" stroke="#7A1626" stroke-width="14" stroke-linecap="round"></path>
-      <path d="M116 78L146 116" stroke="#7A1626" stroke-width="14" stroke-linecap="round"></path>
-      <path d="M104 78L74 116" stroke="#B3213A" stroke-width="10" stroke-linecap="round"></path>
-      <path d="M116 78L146 116" stroke="#B3213A" stroke-width="10" stroke-linecap="round"></path>
-      <circle cx="110" cy="68" r="17" fill="#C9962F" stroke="#8A6414" stroke-width="2"></circle>
-    </svg>
-    <div class="string"></div>
-    <div class="tag">
-      <div class="tag-in">
-        <div class="hole"></div>
-        <p class="for">Para: el equipo de Tesorería</p>
-        <h1>Intercambio de <em>regalos</em></h1>
-        <p class="yr">Tesorería 2026</p>
-        <div class="rule"></div>
-        <p class="warn">Favor de no abrir antes del 9 de diciembre. Se recomienda llegar con ganas de convivir.</p>
-      </div>
-    </div>
-    <div class="cta">
-      <a class="btn btn-red js-maps" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver ubicación</a>
-      <a class="btn btn-line js-cal" href="#" target="_blank" rel="noopener">Agregar al calendario</a>
-    </div>
-  </header>
-
-  <section class="pack">
-    <div class="pack-in">
-      <p class="kicker">Contenido del paquete</p>
-      <div class="li"><span class="k">Fecha</span><span class="dots"></span><span class="v">Miércoles 9 de diciembre de 2026</span></div>
-      <div class="li"><span class="k">Hora</span><span class="dots"></span><span class="v ph js-hora">[HORA POR CONFIRMAR]</span></div>
-      <div class="li"><span class="k">Lugar</span><span class="dots"></span><a class="v js-maps js-lugar" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-      <div class="li"><span class="k">Incluye</span><span class="dots"></span><span class="v">Buena compañía</span></div>
-      <p class="bal">Un cierre de año con balance positivo.</p>
-    </div>
-  </section>
-
-  <section class="honor">
-    <p class="kicker">Invitados de honor</p>
-    <p class="sub">Con su presencia, este cierre de año queda oficialmente autorizado.</p>
-    <div class="cards">
-      <div class="card"><span class="ab">CP</span><span class="nm">Silvia Estela Reyes Gonzalez</span></div>
-      <div class="card"><span class="ab">LD</span><span class="nm">Karla Itzayareth Ramírez Onofre</span></div>
-    </div>
-  </section>
-
-  <footer><p>Tesorería · Intercambio de regalos 2026</p></footer>
-</section>
-
-<!-- ===================================================================
-     OPCIÓN D · REGALO INTERACTIVO
-     =================================================================== -->
-<section class="prop pD" id="prop-d">
-  <div class="snow" data-snow="D"></div>
+<main class="pD" id="prop-d">
+  <div class="snow" id="snow"></div>
   <div class="lights" aria-hidden="true">
     <svg viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 2 Q50 38 100 2" fill="none" stroke="#050B17" stroke-width="2" vector-effect="non-scaling-stroke"></path></svg>
-    <div class="bulbs" data-bulbs="D"></div>
+    <div class="bulbs" id="bulbs"></div>
   </div>
 
   <div class="stage" id="d-stage">
     <!-- LOGO (opcional): ponlo dentro de #d-header, antes del eyebrow -->
     <div id="d-header">
       <p class="d-eyebrow">Tesorería 2026</p>
-      <h1 class="d-title">Tienes un <em>regalo</em></h1>
-      <p class="d-sub">Sellado y etiquetado para el miércoles 9 de diciembre. Favor de no agitarlo.</p>
+      <h1 class="d-title">Tienes una <em>invitación</em></h1>
+      <p class="d-sub">Sellada y etiquetada para el miércoles 9 de diciembre. Favor de no agitarla.</p>
     </div>
 
     <div id="d-box">
@@ -449,49 +138,49 @@ img,svg{max-width:100%}
       </div>
     </div>
 
-    <button type="button" id="d-giftbtn" aria-label="Abrir el regalo"></button>
+    <button type="button" id="d-giftbtn" aria-label="Abrir la invitación"></button>
     <p id="d-hint" class="pulse">Toca el regalo para abrirlo</p>
 
-    <!-- Tarjeta 1 -->
+    <!-- Tarjeta 1 · introducción -->
     <div class="d-card" data-i="0">
       <div class="d-card-in">
         <p class="d-k">Tesorería 2026 · Cierre de año</p>
         <h2 class="d-h big">Intercambio de <em>regalos</em></h2>
         <div class="d-rule"></div>
-        <p class="d-it">Un cierre de año con balance positivo.</p>
+        <p class="d-it">Un pretexto para convivir entre amigos.</p>
         <p class="d-p">Estás cordialmente invitado. Sigue abriendo para ver los detalles.</p>
         <button type="button" class="d-btn d-next">Seguir abriendo</button>
       </div>
     </div>
 
-    <!-- Tarjeta 2 -->
+    <!-- Tarjeta 2 · cuándo -->
     <div class="d-card" data-i="1">
       <div class="d-card-in">
         <p class="d-k">¿Cuándo?</p>
         <p class="d-h">Miércoles 9 de diciembre de 2026</p>
         <div class="d-rule" style="margin:6px 0"></div>
         <p class="d-k">Hora</p>
-        <p class="ph js-hora" style="margin:0;font-size:16px">[HORA POR CONFIRMAR]</p>
+        <p class="d-hora js-hora">7:20 PM</p>
         <button type="button" class="d-btn d-next" style="margin-top:12px">Siguiente</button>
       </div>
     </div>
 
-    <!-- Tarjeta 3 -->
+    <!-- Tarjeta 3 · dónde -->
     <div class="d-card" data-i="2">
       <div class="d-card-in">
         <p class="d-k">¿Dónde?</p>
-        <p class="d-h js-lugar-h">Nos vemos en el lugar del evento</p>
-        <p class="d-p">La ubicación exacta está en el mapa. Llegar a tiempo no requiere factura.</p>
+        <p class="d-h bold">Nos vemos en <span class="js-lugar">Terraza Los Andantes</span></p>
+        <p class="d-p">La ubicación exacta está en el mapa</p>
         <a class="d-btn-line js-maps" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener" style="margin-top:4px">Ver ubicación en el mapa</a>
         <button type="button" class="d-btn d-next" style="margin-top:4px">Siguiente</button>
       </div>
     </div>
 
-    <!-- Tarjeta 4 -->
+    <!-- Tarjeta 4 · invitados de honor -->
     <div class="d-card" data-i="3">
       <div class="d-card-in">
         <p class="d-k">Invitados de honor</p>
-        <p class="d-it" style="font-size:20px;margin-bottom:6px">Con su presencia, este cierre de año queda oficialmente autorizado.</p>
+        <p class="d-it ley">La mera ley 🫡</p>
         <div class="d-name"><span class="ab">CP</span><span class="nm">Silvia Estela Reyes Gonzalez</span></div>
         <div class="d-name"><span class="ab">LD</span><span class="nm">Karla Itzayareth Ramírez Onofre</span></div>
         <button type="button" class="d-btn d-next" style="margin-top:6px">Un último paso</button>
@@ -505,19 +194,22 @@ img,svg{max-width:100%}
         <div class="rc-rows">
           <div class="rc-row"><span class="k">Concepto</span><span class="v">Intercambio de regalos · Tesorería 2026</span></div>
           <div class="rc-row"><span class="k">Fecha</span><span class="v">Miércoles 9 de diciembre de 2026</span></div>
-          <div class="rc-row"><span class="k">Hora</span><span class="v ph js-hora">[HORA POR CONFIRMAR]</span></div>
-          <div class="rc-row"><span class="k">Forma de pago</span><span class="v">Buena vibra</span></div>
+          <div class="rc-row"><span class="k">Hora</span><span class="v js-hora">7:20 PM</span></div>
         </div>
         <div class="rc-foot">
-          <p class="it">Este comprobante no requiere factura.</p>
+          <p class="it">¡No olvides tu regalo o alguien se va a quedar triste!</p>
           <div class="acts">
             <a class="d-btn js-maps" href="https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw" target="_blank" rel="noopener">Ver ubicación</a>
-            <a class="d-btn-line js-cal" href="#" target="_blank" rel="noopener">Agregar al calendario</a>
+            <a class="d-btn-line js-cal" id="cal-btn" href="#" download="Intercambio-Tesoreria-2026.ics">Agregar al calendario</a>
           </div>
+          <p class="cal-note" id="cal-note" hidden>Abre esta invitación en tu celular para añadirla a tu calendario.<br><a id="gcal-link" href="#" target="_blank" rel="noopener">¿Usas Google Calendar? Agrégala aquí</a></p>
           <button type="button" class="d-link" id="d-restart">Volver a abrir el regalo</button>
         </div>
       </div>
     </div>
+
+    <!-- Santa bailando: se coloca solo en la esquina de la tarjeta abierta (ver CONFIG.santaGif) -->
+    <img id="d-santa" alt="" aria-hidden="true" decoding="async">
 
     <div id="d-confetti" aria-hidden="true"></div>
 
@@ -527,84 +219,173 @@ img,svg{max-width:100%}
       <button type="button" class="d-ghost" id="d-skip">Saltar al final</button>
     </div>
   </div>
-</section>
+
+</main>
 
 <script>
 /* =====================================================================
-   CONFIGURACIÓN: cambia aquí los datos y se actualizan las 4 propuestas
+   CONFIGURACIÓN · todo lo que probablemente vayas a cambiar está aquí
    ===================================================================== */
 const CONFIG = {
   titulo: "Intercambio de regalos Tesorería 2026",
   mapsUrl: "https://maps.app.goo.gl/wSWRNCGAkp3uiBty8?g_st=iw",
-  fecha: "2026-12-09",     // AAAA-MM-DD
-  hora: "",                // texto visible, ej. "7:00 p.m."  (vacío = "[HORA POR CONFIRMAR]")
-  horaInicio: "",          // para el calendario, formato 24 h, ej. "19:00"  (vacío = evento de todo el día)
-  duracionHoras: 3,        // duración del evento en el calendario
-  lugarNombre: ""          // ej. "Salón Los Pinos"  (vacío = textos genéricos)
+
+  fecha: "2026-12-09",          // AAAA-MM-DD
+  hora: "7:20 PM",              // texto visible
+  horaInicio: "19:20",          // 24 h, para el calendario (vacío = evento de todo el día)
+  duracionHoras: 3,             // duración del evento en el calendario
+  zonaHoraria: -6,              // México (CDMX/Oaxaca) = UTC-6, sin horario de verano
+  lugarNombre: "Terraza Los Andantes",
+
+  /* MÚSICA: pon tu archivo en la carpeta "audio" junto a este HTML.
+     Déjalo vacío ("") para no usar música. */
+  audioSrc: "audio/musica.mp3",
+  volumen: 0.5,                 // 0 a 1
+
+  /* GIF DE SANTA: archivo en la carpeta "img" junto a este HTML.
+     Debe tener fondo transparente. Vacío ("") = sin Santa. */
+  santaGif: "img/santa.gif",
+
+  /* Opcional: si subes un archivo .ics real al hosting, pon su ruta aquí
+     (ej. "evento.ics"). Vacío = se genera automáticamente. */
+  icsUrl: ""
 };
 
-/* ---------- Aplicar configuración ---------- */
-(function applyConfig(){
-  const pad = n => String(n).padStart(2, "0");
-  const d = CONFIG.fecha.split("-");
-  const y = +d[0], m = +d[1], day = +d[2];
-  let dates, extra = "";
-  if (CONFIG.horaInicio) {
-    const hm = CONFIG.horaInicio.split(":");
-    const h = +hm[0], mi = +hm[1] || 0;
-    const end = h + (CONFIG.duracionHoras || 2);
-    const ds = "" + y + pad(m) + pad(day);
-    dates = ds + "T" + pad(h) + pad(mi) + "00/" + ds + "T" + pad(Math.min(end, 23)) + pad(end > 23 ? 59 : mi) + "00";
-    extra = "&ctz=America/Mexico_City";
-  } else {
-    const next = new Date(Date.UTC(y, m - 1, day + 1));
-    dates = "" + y + pad(m) + pad(day) + "/" + next.getUTCFullYear() + pad(next.getUTCMonth() + 1) + pad(next.getUTCDate());
-  }
-  const calUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-    "&text=" + encodeURIComponent(CONFIG.titulo) +
-    "&dates=" + dates + extra +
-    "&details=" + encodeURIComponent("Cierre de año Tesorería 2026") +
-    (CONFIG.lugarNombre ? "&location=" + encodeURIComponent(CONFIG.lugarNombre) : "");
+/* ---------- Datos en pantalla ---------- */
+document.querySelectorAll(".js-maps").forEach(a => a.href = CONFIG.mapsUrl);
+document.querySelectorAll(".js-hora").forEach(el => el.textContent = CONFIG.hora);
+document.querySelectorAll(".js-lugar").forEach(el => el.textContent = CONFIG.lugarNombre);
 
-  document.querySelectorAll(".js-cal").forEach(a => a.href = calUrl);
-  document.querySelectorAll(".js-maps").forEach(a => a.href = CONFIG.mapsUrl);
-  document.querySelectorAll(".js-hora").forEach(el => {
-    if (CONFIG.hora) { el.textContent = CONFIG.hora; el.classList.remove("ph"); }
-  });
-  if (CONFIG.lugarNombre) {
-    document.querySelectorAll(".js-lugar").forEach(el => el.textContent = CONFIG.lugarNombre);
-    document.querySelectorAll(".js-lugar-h").forEach(el => el.textContent = CONFIG.lugarNombre);
+/* ---------- Calendario ----------
+   Celular: descarga/abre un archivo .ics (Apple, Google, Outlook).
+   Computadora: no se descarga nada; se muestra un aviso para abrirla en el celular
+   y un enlace opcional a Google Calendar.                                      */
+(function calendar(){
+  const btn = document.getElementById("cal-btn");
+  const note = document.getElementById("cal-note");
+  const gcal = document.getElementById("gcal-link");
+
+  const pad = n => String(n).padStart(2, "0");
+  const fmtUTC = t => new Date(t).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const esc = s => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+  const fold = line => { const out = []; while (line.length > 72) { out.push(line.slice(0, 72)); line = " " + line.slice(72); } out.push(line); return out.join("\r\n"); };
+
+  const p = CONFIG.fecha.split("-").map(Number), y = p[0], m = p[1], d = p[2];
+  let start, end, gdates;
+  if (CONFIG.horaInicio) {
+    const hm = CONFIG.horaInicio.split(":").map(Number);
+    const s = Date.UTC(y, m - 1, d, hm[0] - CONFIG.zonaHoraria, hm[1] || 0);
+    const e = s + CONFIG.duracionHoras * 3600000;
+    start = "DTSTART:" + fmtUTC(s);
+    end = "DTEND:" + fmtUTC(e);
+    gdates = fmtUTC(s) + "/" + fmtUTC(e);
+  } else {
+    const n = new Date(Date.UTC(y, m - 1, d + 1));
+    const d1 = "" + y + pad(m) + pad(d);
+    const d2 = "" + n.getUTCFullYear() + pad(n.getUTCMonth() + 1) + pad(n.getUTCDate());
+    start = "DTSTART;VALUE=DATE:" + d1;
+    end = "DTEND;VALUE=DATE:" + d2;
+    gdates = d1 + "/" + d2;
   }
+
+  /* enlace de Google Calendar (para el aviso en computadora) */
+  gcal.href = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+    "&text=" + encodeURIComponent(CONFIG.titulo) +
+    "&dates=" + gdates +
+    "&details=" + encodeURIComponent("Un pretexto para convivir entre amigos. ¡No olvides tu regalo!") +
+    "&location=" + encodeURIComponent(CONFIG.lugarNombre);
+
+  /* ¿celular o computadora? */
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+                   (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  if (!isMobile) {
+    btn.removeAttribute("download");
+    btn.addEventListener("click", e => {
+      e.preventDefault();
+      note.hidden = false;
+      window.dispatchEvent(new Event("resize"));   // reacomoda a Santa si la tarjeta creció
+    });
+    return;
+  }
+
+  if (CONFIG.icsUrl) { btn.href = CONFIG.icsUrl; return; }
+  const lines = [
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Invitacion Tesoreria 2026//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    "BEGIN:VEVENT",
+    "UID:invitacion-tesoreria-2026@invitacion",
+    "DTSTAMP:" + fmtUTC(Date.now()),
+    start, end,
+    "SUMMARY:" + esc(CONFIG.titulo),
+    "DESCRIPTION:" + esc("Un pretexto para convivir entre amigos. ¡No olvides tu regalo! Ubicación: " + CONFIG.mapsUrl),
+    "LOCATION:" + esc(CONFIG.lugarNombre),
+    "URL:" + CONFIG.mapsUrl,
+    "BEGIN:VALARM", "TRIGGER:-PT2H", "ACTION:DISPLAY", "DESCRIPTION:Intercambio de regalos Tesorería 2026", "END:VALARM",
+    "END:VEVENT", "END:VCALENDAR"
+  ];
+  const ics = lines.map(fold).join("\r\n") + "\r\n";
+  btn.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
 })();
 
-/* ---------- Generadores de nieve / confeti / focos ---------- */
-function rnd(i, a, b) { return ((i * a + b) % 233280) / 233280; }
+/* ---------- GIF de Santa (carga) ---------- */
+(function santaLoad(){
+  const s = document.getElementById("d-santa");
+  if (!CONFIG.santaGif) return;
+  s.onload = () => { s.dataset.ok = "1"; window.dispatchEvent(new Event("resize")); };
+  s.onerror = () => { s.style.display = "none"; };   // si el archivo no existe, simplemente no se muestra
+  s.src = CONFIG.santaGif;
+})();
 
-function makeFlakes(box, o) {
-  const n = o.n || 30;
-  for (let i = 0; i < n; i++) {
+/* ---------- Música de fondo ----------
+   Los navegadores NO permiten reproducir sonido sin que la persona toque
+   la pantalla primero. Por eso: se intenta al cargar y, si el navegador lo
+   bloquea, arranca solo con el primer toque (el del regalo). */
+(function music(){
+  if (!CONFIG.audioSrc) return;
+  const btn = document.getElementById("music-btn");
+  const audio = new Audio();
+  audio.loop = true;
+  audio.preload = "auto";
+  audio.volume = CONFIG.volumen;
+  audio.src = CONFIG.audioSrc;
+  let wanted = true, playing = false;
+
+  function sync() { btn.setAttribute("aria-pressed", String(playing)); }
+  function tryPlay() {
+    if (!wanted || playing) return;
+    const pr = audio.play();
+    if (pr && pr.then) pr.then(() => { playing = true; sync(); cleanup(); }).catch(() => {});
+  }
+  const evs = ["pointerdown", "touchstart", "keydown"];
+  function cleanup() { evs.forEach(e => document.removeEventListener(e, tryPlay)); }
+  evs.forEach(e => document.addEventListener(e, tryPlay, { passive: true }));
+
+  btn.addEventListener("click", () => {
+    if (playing) { audio.pause(); playing = false; wanted = false; }
+    else { wanted = true; tryPlay(); }
+    sync();
+  });
+  audio.addEventListener("canplay", () => btn.classList.add("show"), { once: true });
+  audio.addEventListener("error", () => { btn.classList.remove("show"); });
+  btn.classList.add("show");
+  sync();
+  tryPlay();                       // intento de reproducción automática al entrar
+})();
+
+/* ---------- Nieve y focos ---------- */
+function rnd(i, a, b) { return ((i * a + b) % 233280) / 233280; }
+(function decor(){
+  const snow = document.getElementById("snow");
+  for (let i = 0; i < 36; i++) {
     const r1 = rnd(i, 9301, 49297), r2 = rnd(i, 4271, 12345), r3 = rnd(i, 7919, 977);
+    const s = 3 + Math.round(r2 * 4);
     const el = document.createElement("div");
     el.className = "flake";
-    let shape, bg;
-    if (o.confetti) {
-      const w = 6 + Math.round(r2 * 3), h = 10 + Math.round(r3 * 4);
-      shape = "width:" + w + "px;height:" + h + "px;border-radius:1px;";
-      bg = o.palette[i % o.palette.length];
-    } else {
-      const s = 3 + Math.round(r2 * 4);
-      shape = "width:" + s + "px;height:" + s + "px;border-radius:50%;";
-      bg = o.color;
-    }
-    const dur = o.durBase + Math.round(r3 * o.durVar);
-    const delay = -Math.round(r2 * o.delayVar);
-    el.style.cssText = "position:absolute;top:" + (o.top || 0) + "px;left:" + Math.round(r1 * 100) + "%;" + shape +
-      "background:" + bg + ";opacity:0;pointer-events:none;animation:" + o.anim + " " + dur + "s linear " + delay + "s infinite";
-    box.appendChild(el);
+    el.style.cssText = "position:absolute;top:0;left:" + Math.round(r1 * 100) + "%;width:" + s + "px;height:" + s + "px;border-radius:50%;background:#FAF3E4;opacity:0;pointer-events:none;animation:fallD " +
+      (11 + Math.round(r3 * 10)) + "s linear " + (-Math.round(r2 * 16)) + "s infinite";
+    snow.appendChild(el);
   }
-}
-
-function makeBulbs(box, colors, n) {
+  const colors = ["#E5374F", "#F2C14E", "#7BD389", "#FAF3E4"], n = 16, bulbs = document.getElementById("bulbs");
   for (let i = 0; i < n; i++) {
     const t = i / (n - 1);
     const y = 2 * (1 - t) * (1 - t) + 2 * 2 * 19 * t * (1 - t) + 2 * t * t;
@@ -613,53 +394,27 @@ function makeBulbs(box, colors, n) {
     el.className = "bulb";
     el.style.cssText = "width:14px;height:22px;margin-top:" + Math.round(y + 2) + "px;border-radius:50% 50% 50% 50% / 38% 38% 62% 62%;background:" + c +
       ";box-shadow:0 0 14px 3px " + c + "99;animation:tw " + (1.6 + (i % 4) * 0.5) + "s ease-in-out " + (-(i % 5) * 0.4) + "s infinite";
-    box.appendChild(el);
+    bulbs.appendChild(el);
   }
-}
-
-document.querySelectorAll("[data-snow]").forEach(box => {
-  const k = box.dataset.snow;
-  if (k === "A") makeFlakes(box, { n: 30, anim: "fallA", color: "#F6EFE0", durBase: 9, durVar: 9, delayVar: 14 });
-  if (k === "B") makeFlakes(box, { n: 30, anim: "fallB", color: "#FAF3E4", top: 80, durBase: 9, durVar: 9, delayVar: 14 });
-  if (k === "C") makeFlakes(box, { n: 26, anim: "confC", confetti: true, palette: ["#B3213A", "#14442F", "#C9962F", "#B3213A"], durBase: 10, durVar: 9, delayVar: 16 });
-  if (k === "D") makeFlakes(box, { n: 36, anim: "fallD", color: "#FAF3E4", durBase: 11, durVar: 10, delayVar: 16 });
-});
-const bulbColors = ["#E5374F", "#F2C14E", "#7BD389", "#FAF3E4"];
-document.querySelectorAll("[data-bulbs]").forEach(box => makeBulbs(box, bulbColors, 16));
-
-/* ---------- Barra superior: cambiar de propuesta ---------- */
-(function tabs(){
-  const buttons = document.querySelectorAll(".topbar [data-tab]");
-  function show(id) {
-    if (!document.getElementById("prop-" + id)) id = "a";
-    document.querySelectorAll(".prop").forEach(s => s.classList.toggle("active", s.id === "prop-" + id));
-    buttons.forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === id ? "true" : "false"));
-    history.replaceState(null, "", "#" + id);
-    window.scrollTo(0, 0);
-  }
-  buttons.forEach(b => b.addEventListener("click", () => show(b.dataset.tab)));
-  show((location.hash || "#a").slice(1));
 })();
 
 /* =====================================================================
-   OPCIÓN D · lógica del regalo por pasos
+   Lógica del regalo por pasos
    ===================================================================== */
 (function giftD(){
   const $ = id => document.getElementById(id);
   const state = { step: 0, phase: 0 };
   let t1, t2;
 
-  const cards = Array.from(document.querySelectorAll("#prop-d .d-card"));
+  const cards = Array.from(document.querySelectorAll(".d-card"));
   const header = $("d-header"), box = $("d-box"), wig = $("d-wig"), inner = $("d-inner"),
         bribbon = $("d-bribbon"), lid = $("d-lid"), bow = $("d-bow"), giftBtn = $("d-giftbtn"),
         hint = $("d-hint"), controls = $("d-controls"), backBtn = $("d-back"), skipBtn = $("d-skip"),
         dotsBox = $("d-dots"), confetti = $("d-confetti");
 
-  /* puntitos de progreso */
   const dots = [];
   for (let i = 1; i <= 5; i++) { const s = document.createElement("span"); dotsBox.appendChild(s); dots.push(s); }
 
-  /* confeti final */
   const confColors = ["#E5374F", "#F2C14E", "#7BD389", "#FAF3E4", "#6FB1FF", "#FFB4C0"];
   const pieces = [];
   for (let i = 0; i < 48; i++) {
@@ -676,6 +431,22 @@ document.querySelectorAll("[data-bulbs]").forEach(box => makeBulbs(box, bulbColo
     pieces.push(p);
   }
 
+  /* Santa: se queda en la esquina inferior derecha de la tarjeta abierta */
+  const santa = $("d-santa");
+  function placeSanta() {
+    if (santa.dataset.ok !== "1") return;
+    const step = state.step, open = step > 0;
+    const cur = cards[Math.max(0, step - 1)];
+    const sw = santa.offsetWidth || (window.innerWidth >= 520 ? 120 : 100);
+    const stageW = $("d-stage").clientWidth;
+    const h = cur.offsetHeight;
+    santa.style.cssText = "display:block;left:" + (stageW - sw + 6) + "px;top:" + Math.round(h - sw + 14) + "px;opacity:" + (open ? 1 : 0) +
+      ";transition:top .8s cubic-bezier(.2,.8,.2,1) .1s,opacity .5s ease " + (step === 1 ? 0.9 : 0.1) + "s";
+  }
+  window.addEventListener("resize", placeSanta);
+  window.addEventListener("load", placeSanta);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeSanta);
+
   function render() {
     const step = state.step, phase = state.phase, open = step > 0;
 
@@ -683,7 +454,7 @@ document.querySelectorAll("[data-bulbs]").forEach(box => makeBulbs(box, bulbColo
       const rel = i - (step - 1);
       let t = "translateY(300px) scale(.4)", o = 0, z = 1;
       if (step > 0) {
-        if (rel < 0)       { t = "translateY(-130%) rotate(" + (i % 2 ? 8 : -8) + "deg)"; o = 0; z = 1; }
+        if (rel < 0)        { t = "translateY(-130%) rotate(" + (i % 2 ? 8 : -8) + "deg)"; o = 0; z = 1; }
         else if (rel === 0) { t = "translateY(0) scale(1)"; o = 1; z = 20; }
         else if (rel === 1) { t = "translateY(16px) scale(.95)"; o = 0.75; z = 19; }
         else if (rel === 2) { t = "translateY(30px) scale(.9)"; o = 0.4; z = 18; }
@@ -725,6 +496,7 @@ document.querySelectorAll("[data-bulbs]").forEach(box => makeBulbs(box, bulbColo
       p.el.style.cssText = "position:absolute;left:50%;top:240px;z-index:40;width:8px;height:14px;border-radius:1px;background:" + p.color +
         ";pointer-events:none;transform:" + tr + ";opacity:" + op + ";transition:" + tn;
     });
+    placeSanta();
   }
 
   function go(n) {
@@ -747,7 +519,7 @@ document.querySelectorAll("[data-bulbs]").forEach(box => makeBulbs(box, bulbColo
   backBtn.addEventListener("click", () => go(state.step - 1));
   skipBtn.addEventListener("click", () => go(5));
   $("d-restart").addEventListener("click", () => go(0));
-  document.querySelectorAll("#prop-d .d-next").forEach(b => b.addEventListener("click", () => go(state.step + 1)));
+  document.querySelectorAll(".d-next").forEach(b => b.addEventListener("click", () => go(state.step + 1)));
 
   render();
 })();
